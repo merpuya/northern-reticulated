@@ -29,7 +29,7 @@ An MCP (Model Context Protocol) server that connects to your Smartsheet account,
 ### 2. Install Dependencies
 
 ```bash
-cd /Users/aca34/smartsheet-mcp-server
+cd smartsheet-mcp-server
 npm install
 ```
 
@@ -48,7 +48,7 @@ Add this server to your Claude Code MCP configuration. Edit `~/.claude/settings.
   "mcpServers": {
     "smartsheet": {
       "command": "node",
-      "args": ["/Users/aca34/smartsheet-mcp-server/dist/index.js"],
+      "args": ["/PROJECT_PATH_HERE/dist/index.js"],
       "env": {
         "SMARTSHEET_API_KEY": "YOUR_API_KEY_HERE"
       }
